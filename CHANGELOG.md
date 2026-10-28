@@ -1,5 +1,9 @@
 # Archive release history
 
+## Alpha Revision 5
+
+- Restored Discovery's previous effect: when a Library search finds zero cards, put the top card of your Archive into your hand.
+
 ## Alpha Revision 4
 
 - Changed Discovery to reveal Archive cards until the first card that qualifies for the failed Library search. You must take that card where the search specifies, following its instructions for that card. Put the other revealed cards on the bottom in a random order; if none qualify, you get no card.
