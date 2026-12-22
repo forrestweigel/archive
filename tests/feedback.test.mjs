@@ -6,8 +6,8 @@ const originalFetch = globalThis.fetch;
 const originalEnv = { ...process.env };
 const valid = {
   submissionId: "01234567-89ab-4def-8123-456789abcdef",
-  website: "", players: "4", duration: "60", exchanges: "Often", solRing: "Two",
-  exchangeChoices: "Once", ending: "Combat", notes: "Good game",
+  website: "", players: "4", duration: "60", exchanges: "Often", solRing: "Faster starts",
+  exchangeChoices: "Found a land", ending: "Combat", notes: "Good game",
 };
 function request(data = valid, headers = {}) {
   return new Request("https://playarchivemtg.com/api/feedback", {
@@ -47,8 +47,8 @@ test("sends the complete report only to the configured recipient, with stable re
   assert.match(email.text, /Players: 4/);
   assert.match(email.text, /Game duration \(minutes\): 60/);
   assert.match(email.text, /Exchanges: Often/);
-  assert.match(email.text, /Exchange decisions: Once/);
-  assert.match(email.text, /Players starting with Sol Ring in play: Two/);
+  assert.match(email.text, /Exchange and opening hands: Found a land/);
+  assert.match(email.text, /Sol Ring in the first few turns: Faster starts/);
   assert.match(email.text, /Game ending: Combat/);
   assert.match(email.text, /Good game/);
   assert.equal(calls[0].headers["Idempotency-Key"], calls[1].headers["Idempotency-Key"]);

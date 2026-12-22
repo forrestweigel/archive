@@ -13,12 +13,12 @@ For exact gameplay rules, always read the repository-root `RULES.md`. `RULES.md`
 
 ## What Archive is
 
-**Archive** is a Magic: The Gathering Commander variant with six design goals, including letting players bring an existing legal Commander deck and play without rebuilding it.
+**Archive** is a Magic: The Gathering Commander variant with six design goals, including keeping deck changes small. Every legal Commander deck used for Archive must include Sol Ring.
 
 A normal Commander deck is transformed at game setup:
 
 - The commander or commanders go in the command zone as normal.
-- If your deck includes Sol Ring, you may put it onto the battlefield before shuffling the rest.
+- Put Sol Ring from the deck onto the battlefield before shuffling the rest.
 - 50 become the player's Library.
 - The rest form the face-down Archive.
 - Everyone draws seven cards. No mulligans.
@@ -35,11 +35,11 @@ Archive has six design goals:
 3. Speed up games.
 4. Raise and normalize power levels so decks can play closer to their peak.
 5. Help players overcome both mana flood and mana starvation.
-6. Require no rebuilding: use existing legal Commander decks and just play.
+6. Keep deck changes small so players can use familiar Commander decks.
 
-These address repetitive play, reliance on exact-card plans, long games, power gaps, mana problems, and the burden of rebuilding. No rebuilding is a goal in its own right, not merely a constraint.
+These address repetitive play, reliance on exact-card plans, long games, power gaps, mana problems, and the burden of rebuilding. A player whose deck lacks Sol Ring must make room for it.
 
-The split disrupts linear plans. Optional Sol Ring aims to bring decks closer to their peak and narrow power gaps. Exchange can help with flood or starvation without guaranteeing a particular card.
+The split disrupts linear plans. Starting with Sol Ring on the battlefield aims to bring decks closer to their peak and narrow power gaps. Exchange can help with flood or starvation without guaranteeing a particular card.
 
 Keep design intentions separate from demonstrated outcomes. Alpha playtesting explores whether and how consistently these goals are achieved; do not promise equal power, shorter games, or freedom from mana problems. Improvisation and adapting to available cards support the goals, but should not replace the explanation of why Archive exists.
 
@@ -47,7 +47,7 @@ The format should remain easy to explain and physically easy to play.
 
 ## Signature mechanics
 
-Keep the four setup steps together in play order. Put commanders in the command zone and optionally put Sol Ring from the deck onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven even when Sol Ring is in play. There are no mulligans, including the free multiplayer mulligan. Players start at 30 life.
+Keep the four setup steps together in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven and keep them. No mulligans. Explain how Exchange helps players adjust a rough opening hand at sorcery speed starting on their first turn. Never offer a pregame Exchange or guarantee a useful card. Players start at 30 life.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 
@@ -57,7 +57,7 @@ When proposing website copy, UI, examples, or future features, preserve these pr
 
 ### Bring your deck
 
-Archive's strongest onboarding benefit is that it requires no special deckbuilding. Avoid language that implies players need an Archive-specific deck.
+Sol Ring is required in the 100. Players whose legal deck already includes it can play unchanged. Otherwise, swap a card for Sol Ring before setup.
 
 ### The Archive stays face down
 
@@ -80,7 +80,7 @@ The 50-card Library and 30 starting life are part of the format's pacing. The Ar
 Use these terms consistently.
 
 **Archive**  
-The face-down pile of 49 cards in the standard setup. It is separate from the Library and ordinary Magic zones.
+The face-down pile of 48 cards in the standard one-commander setup. It is separate from the Library and ordinary Magic zones.
 
 **Library**  
 The Library always starts with 50 cards from the shuffled deck during Archive setup, before normal Commander setup continues.
@@ -131,10 +131,10 @@ Use:
 - **Open Sans** for body text and supporting interface copy
 - Load the supplied `app/fonts/GothamNarrow-Bold.woff2` (700) and `app/fonts/GothamNarrow-Black.woff2` (900) through `next/font/local`; use Black for primary display headings and Bold for other headings
 - Editorial resource grids, clear card headings, and generous spacing
-- A prominent, readable `99 → 50 Library + 49 Archive` setup diagram
+- A prominent, readable `98 → 50 Library + 48 Archive` setup diagram
 - Responsive layouts, accessible contrast, and visible keyboard focus states
 
-Keep the homepage’s rules and onboarding clear within this more expressive presentation. Visual richness should support the message that players can bring their existing Commander decks.
+Keep the homepage’s rules and onboarding clear within this more expressive presentation. Visual richness should support the message that players can bring a Commander deck with Sol Ring.
 
 Avoid:
 
@@ -166,18 +166,18 @@ Quality over quantity, every time. Keep only content that helps players understa
 A first-time visitor should understand Archive in this order:
 
 1. **Archive is a Commander variant.**
-2. **Use the Commander deck you already have.**
+2. **Bring a legal Commander deck with Sol Ring.**
 3. **Understand why Archive exists: its six design goals.**
-4. **Explain optional Sol Ring before the standard split.**
+4. **Put Sol Ring onto the battlefield before shuffling and splitting.**
 5. **Start at 30 life and draw seven with no mulligans.**
 6. **Learn Exchange.**
 7. **Everything else follows normal Commander rules.**
 
 The visual centerpiece should be the setup transformation:
 
-`99 → 50 LIBRARY + 49 ARCHIVE`
+`98 → 50 LIBRARY + 48 ARCHIVE`
 
-Show both one-commander examples in the shared deck diagram. The standard split is 99 → 50 + 49. With Sol Ring on the battlefield, it is 98 → 50 + 48. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
+Show the one-commander split after putting Sol Ring onto the battlefield. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
 
 Do not bury this below extensive explanation.
 
@@ -185,7 +185,7 @@ Do not bury this below extensive explanation.
 
 ### Home / How to Play
 
-Fast onboarding with a brief statement of purpose, setup diagram, starting life, optional Sol Ring and Exchange. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
+Fast onboarding with a brief statement of purpose, setup diagram, starting life, required Sol Ring and Exchange. On desktop, stack the explanation of Archive access and no mulligans next to the Exchange card. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
 
 ### Rules & Reference
 
@@ -206,7 +206,7 @@ Collect structured feedback useful for Alpha development. Useful fields may incl
 - Player count
 - Approximate game duration
 - Number or frequency of Exchanges
-- Sol Ring starts and how seeing a card first affected Exchange decisions
+- How Sol Ring affected early turns and how Exchange helped with opening hands
 - How the game ended
 - Whether the smaller Library materially affected the game
 - Rules confusion encountered
@@ -227,8 +227,8 @@ Front:
 
 - Supplied Archive logo, with **SHUFFLE. SPLIT. PLAY.** readable when space allows
 - Alpha designation
-- Four setup steps from `RULES.md`, including the optional Sol Ring start and no mulligans
-- Shared deck diagram with both one-commander examples
+- Four setup steps from `RULES.md`, including the required Sol Ring start and no mulligans
+- Shared deck diagram with the one-commander split
 - Starting Life: 30
 - `All other Commander rules apply.`
 

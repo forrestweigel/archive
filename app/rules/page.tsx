@@ -51,18 +51,19 @@ export default function Rules() {
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>Starting with Sol Ring</CardTitle>
+              <CardTitle>A one-land opening hand</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm leading-7 text-muted-foreground">
               <p>
-                You put your commander in the command zone and Sol Ring on the
-                battlefield. Shuffle the remaining {archiveFormat.solRingDeckSize} cards.
-                The top {archiveFormat.librarySize} form your Library and the
-                other {archiveFormat.solRingArchiveSize} form your Archive.
+                Your opening seven include just one land. Sol Ring is already on
+                the battlefield, but you need colored mana. You keep your hand
+                and use Exchange in your first main phase with the stack empty.
               </p>
               <p>
-                You draw seven cards and keep them. On your first turn, you can
-                tap Sol Ring for two colorless mana before playing a land.
+                Put the top card of your Archive into your hand. If it’s a land
+                you need, keep it and put an expensive spell on the bottom of your
+                Archive. If the new card doesn’t help, you can put it back on the
+                bottom and try again on your next turn.
               </p>
             </CardContent>
           </Card>

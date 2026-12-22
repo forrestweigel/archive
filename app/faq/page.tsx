@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/accordion";
 export const metadata = createPageMetadata({
   title: "Frequently asked questions",
-  description: `Answers to Archive ${archiveFormat.release} questions about starting with Sol Ring in play, splitting your deck, mulligans and Exchange.`,
+  description: `Answers to Archive ${archiveFormat.release} questions about the Sol Ring requirement, splitting your deck and how Exchange helps with opening hands.`,
   path: "/faq",
 });
 export default function FAQ() {

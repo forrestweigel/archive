@@ -9,7 +9,7 @@ import goblet from "@/app/artwork/goblet.jpg";
 
 export const metadata = createPageMetadata({
   title: "About Archive",
-  description: "Six goals for Commander: more variety, less reliance on one plan, faster games, closer power levels, help with mana problems, and no rebuilding.",
+  description: "Archive aims for more variety, less reliance on one plan, faster games, closer power levels, help with mana problems and an easy start with familiar decks.",
   path: "/about",
 });
 
@@ -35,8 +35,8 @@ const goals = [
     text: "Too many lands or too few can leave a player unable to participate. Archive aims to reduce games where mana problems keep someone from playing their cards and making meaningful decisions.",
   },
   {
-    title: "No rebuilding required",
-    text: "Trying a different way to play should not require another deck or changes to a favorite list. Use your existing legal Commander decks and just play, without rebuilding or buying additional cards.",
+    title: "Keep deck changes small",
+    text: "Building a new deck takes time and money. Archive aims to make it easy to try a different way to play while keeping the deck you already enjoy.",
   },
 ];
 

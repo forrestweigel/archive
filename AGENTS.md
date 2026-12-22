@@ -63,9 +63,9 @@ Archive has six design goals:
 3. Speed up games.
 4. Raise and normalize power levels so decks can play closer to their peak.
 5. Help players overcome both mana flood and mana starvation.
-6. Require no rebuilding: use existing legal Commander decks and just play.
+6. Keep deck changes small so players can use familiar Commander decks.
 
-Describe these as design goals, not proven playtest outcomes. No rebuilding is a goal in its own right. Explain the Commander problems behind the format; improvisation is part of the intended experience, not its whole purpose. Keep hero and FAQ copy comparable in length to the surrounding content.
+Describe these as design goals, not proven playtest outcomes. Keeping deck changes small is a goal in its own right. Explain the Commander problems behind the format; improvisation is part of the intended experience, not its whole purpose. Keep hero and FAQ copy comparable in length to the surrounding content.
 
 The site should help a Commander player answer these questions quickly:
 
@@ -77,13 +77,13 @@ The site should help a Commander player answer these questions quickly:
 6. Where can I get the reference card?
 7. How can I submit playtest feedback?
 
-The key onboarding message is that **players use their existing legal Commander decks without rebuilding them**.
+The key onboarding message is **bring a legal Commander deck that includes Sol Ring**. If it is missing, swap a card for Sol Ring to keep the deck at 100 cards.
 
 The defining setup visual is:
 
-`99 cards → 50-card Library + 49-card Archive`
+`98 cards → 50-card Library + 48-card Archive`
 
-Show both one-commander examples in the shared deck diagram. The standard split is 99 → 50 + 49. With Sol Ring on the battlefield, it is 98 → 50 + 48. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
+Show the one-commander split after putting Sol Ring onto the battlefield. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
 
 ## Planned site areas
 
@@ -120,7 +120,7 @@ Capitalize defined format terms consistently:
 - Exchange
 - Sol Ring
 
-Keep the four setup steps together in play order. Put commanders in the command zone and optionally put Sol Ring from the deck onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven even when Sol Ring is in play. There are no mulligans, including the free multiplayer mulligan. Players start at 30 life.
+Keep the four setup steps together in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven and keep them. No mulligans. Explain how Exchange helps players adjust a rough opening hand at sorcery speed starting on their first turn. Never offer a pregame Exchange or guarantee a useful card. Players start at 30 life.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 

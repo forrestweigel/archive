@@ -20,16 +20,16 @@ export function getRuleSection(number: number) {
 export const faqs = [
   [
     "Why was Archive created?",
-    "Archive aims to increase variety, weaken decks that rely on a single plan, speed up games, raise power levels and narrow gaps, and help with mana flood and starvation, all using your existing Commander decks without rebuilding.",
+    "Archive aims to make games more varied and faster, weaken decks that rely on one plan, raise power levels and narrow gaps, help with mana flood and starvation, and keep deck changes small.",
     "/about",
   ],
   [
-    "Do I need to build a new deck?",
-    `No. Bring an existing legal Commander deck of ${archiveFormat.deckSize} cards, including your commander or commanders. Archive does not require you to rebuild or modify it.`,
+    "Can I use my Commander deck?",
+    `Yes, if it’s a legal Commander deck that includes Sol Ring. If it’s missing Sol Ring, swap out a card for it so your deck stays at ${archiveFormat.deckSize} cards, including your commander or commanders.`,
   ],
   [
-    "Can I start with Sol Ring on the battlefield?",
-    "Yes, if Sol Ring is in your deck. Put it onto the battlefield before you shuffle, or leave it in your deck and shuffle it in. If your deck doesn’t include Sol Ring, you don’t get one.",
+    "Where does Sol Ring start?",
+    "Every player puts their deck’s Sol Ring onto the battlefield before shuffling. You still draw seven cards from your Library.",
   ],
   [
     "Can I choose which cards go into my Library?",
@@ -37,15 +37,11 @@ export const faqs = [
   ],
   [
     `Does the Archive always start with ${archiveFormat.standardArchiveSize} cards?`,
-    `No. Your Library always gets the top ${archiveFormat.librarySize} cards. With one commander, that leaves ${archiveFormat.standardArchiveSize} cards in your Archive, or ${archiveFormat.solRingArchiveSize} if you put Sol Ring onto the battlefield before shuffling.`,
+    `No. The Library always gets the top ${archiveFormat.librarySize} cards. With one commander, the remaining ${archiveFormat.standardArchiveSize} cards form your Archive. With more commanders, fewer cards remain.`,
   ],
   [
-    "Does Sol Ring count toward my opening hand?",
-    "No. If you start with Sol Ring on the battlefield, you still draw seven cards from your Library.",
-  ],
-  [
-    "Can I take a mulligan?",
-    "No. Everyone keeps their opening seven. There’s no free multiplayer mulligan in Archive.",
+    "Why are there no mulligans?",
+    "Everyone keeps their opening seven. Exchange lets you adjust a rough hand one card at a time, starting on your first turn. For example, if you need a land, you can see what you get from your Archive before deciding which card to put back.",
   ],
   [
     "Can I search or look through my Archive?",
@@ -69,6 +65,6 @@ export const faqs = [
   ],
   [
     "What about commander damage and commander tax?",
-    "Normal Commander rules still apply, including commander damage, commander tax, the command zone, color identity, and deck construction.",
+    "Normal Commander rules still apply, including commander damage, commander tax, the command zone and color identity.",
   ],
 ];

@@ -38,9 +38,9 @@ export default function Home() {
             PLAY.
           </h1>
           <p className="hero-description">
-            Archive aims for more
-            varied games, faster finishes, and closer competition, with ways to
-            work through mana flood or starvation. All while using your existing Commander decks!
+            Bring a legal Commander deck with Sol Ring. Archive aims for more
+            varied games, faster finishes, and closer competition. Exchange
+            helps you play through too many lands or too few.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild size="lg">
@@ -74,40 +74,38 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="section-dark section-pad">
-        <div className="shell">
-          <div className="section-heading">
-            <div>
-              <h2>USING YOUR ARCHIVE</h2>
-            </div>
-            <p>
-              Your Archive stays face down, separate from your Library.
+      <section className="section-dark section-pad" aria-labelledby="using-archive">
+        <div className="shell grid gap-8 lg:grid-cols-[5fr_6fr] lg:gap-x-16">
+          <div className="lg:self-end">
+            <h2 id="using-archive" className="text-balance">USING YOUR ARCHIVE</h2>
+            <p className="mt-5 max-w-prose leading-7 text-white/80">
+              Keep your Archive face down and separate from your Library.
+              Exchange is the only way to access its cards. Your Archive
+              won’t refill an empty Library.
             </p>
           </div>
-          <div className="mx-auto max-w-2xl">
-            <Card className="mechanic-card">
-              <CardHeader>
-                <CardTitle>Exchange</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p>
-                  <strong>Once during each of your turns</strong>, <strong>as a sorcery</strong>,
-                  you may put the top card of your Archive into your hand. Then choose any
-                  card in your hand and put it on the bottom of your Archive.
-                </p>
-                <MechanicDiagram />
-                <p className="text-sm text-white/50">
-                  You can put back the card you just received.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-          <div className="mt-10 flex flex-col justify-between gap-5 border-t border-white/15 pt-7 md:flex-row">
-            <p className="text-sm text-white/60">
-              Everything else follows normal Commander rules. Your Archive is
-              not a backup Library.
+          <Card className="mechanic-card lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
+            <CardHeader>
+              <CardTitle>Exchange</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p>
+                <strong>Once during each of your turns, as a sorcery,</strong>{" "}
+                you may put the top card of your Archive into your hand. Then choose
+                any card in your hand and put it on the bottom of your Archive.
+              </p>
+              <MechanicDiagram />
+              <p>You can put back the card you just received.</p>
+            </CardContent>
+          </Card>
+          <div className="lg:self-start">
+            <h3 className="text-2xl">Why no mulligans?</h3>
+            <p className="mt-2 max-w-prose leading-7 text-white/80">
+              Exchange lets you work on a rough opening hand from your first turn.
+              Short on lands? If the top card of your Archive is a land you need,
+              keep it and put an expensive spell on the bottom.
             </p>
-            <Link href="/rules" className="text-link shrink-0">
+            <Link href="/rules" className="text-link mt-6">
               Read the complete rules <ArrowUpRight />
             </Link>
           </div>

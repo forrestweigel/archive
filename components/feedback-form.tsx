@@ -97,18 +97,17 @@ export function FeedbackForm() {
         </div>
         <div>
           <label htmlFor="solRing" className="form-label">
-            How many players started with Sol Ring on the battlefield?
+            How did starting with Sol Ring affect the first few turns?
           </label>
           <Input
             id="solRing"
             name="solRing"
             maxLength={500}
-            placeholder="Enter 0 if nobody did"
           />
         </div>
         <div>
           <label htmlFor="exchangeChoices" className="form-label">
-            How did seeing the new card affect your Exchange decisions?
+            How did Exchange affect the way you played your opening hand without mulligans?
           </label>
           <Textarea
             id="exchangeChoices"

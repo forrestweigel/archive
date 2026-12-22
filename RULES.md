@@ -2,28 +2,28 @@
 
 **Release:** Alpha
 
-Archive is a variant of Commander designed to be played with an existing legal Commander deck. Unless these rules say otherwise, normal Commander rules apply.
+Archive is a Commander variant. Unless these rules say otherwise, normal Commander rules apply.
 
 ## 1. Deck and starting life
 
-Each player brings a legal Commander deck of 100 cards, including their commander or commanders. No rebuilding is required.
+Each player brings a legal Commander deck of 100 cards, including their commander or commanders. **Every deck must include Sol Ring** as one of those 100 cards.
 
 Each player begins the game with **30 life**.
 
 ## 2. Setup
 
 1. **Commanders and Sol Ring**
-   Put your commander or commanders in the command zone. If your deck includes Sol Ring, you may put it onto the battlefield.
+   Put your commander or commanders in the command zone and your deck’s Sol Ring onto the battlefield.
 2. **Shuffle**
    Shuffle all remaining cards together.
 3. **Split**
    Take the top 50 cards as your **Library** without looking at them. Place the rest face down as your **Archive**.
 4. **Draw**
-   Draw seven cards from your Library, even if Sol Ring is in play. **No mulligans.**
+   Draw seven cards from your Library and keep them. **No mulligans.** Starting on your first turn, you can use Exchange at sorcery speed to improve your hand one card at a time.
 
 ## 3. The Archive
 
-Your Library always starts with 50 cards. The rest of the shuffled deck forms your Archive, usually 49 cards. With one commander and Sol Ring on the battlefield, your Archive starts with 48 cards.
+Your Library always starts with 50 cards. The rest of the shuffled deck forms your Archive. With one commander in the command zone and Sol Ring on the battlefield, you shuffle 98 cards and your Archive starts with 48 cards.
 
 Keep your Archive face down and separate from your Library. Ordinary Magic effects do not treat the Archive as any normal game zone. Only Archive rules can access or move its cards.
 
@@ -41,4 +41,4 @@ Your Archive does not refill an empty Library. Normal Magic rules for drawing fr
 
 Except for the changes stated in this document, normal Commander rules apply.
 
-This includes normal rules governing the command zone, commander tax, commander damage, color identity, deck construction, and other Commander game rules.
+This includes normal rules governing the command zone, commander tax, commander damage and color identity.

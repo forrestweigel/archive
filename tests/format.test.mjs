@@ -17,22 +17,24 @@ test("presentation values agree with the canonical rules", () => {
   assert.equal(Number(capture(/deck of (\d+) cards/)), archiveFormat.deckSize);
   assert.equal(Number(capture(/top (\d+) cards as your \*\*Library\*\*/)), archiveFormat.librarySize);
   assert.equal(Number(capture(/begins the game with \*\*(\d+) life\*\*/)), archiveFormat.startingLife);
-  assert.equal(Number(capture(/usually (\d+) cards/)), archiveFormat.standardArchiveSize);
+  assert.equal(Number(capture(/you shuffle (\d+) cards/)), archiveFormat.standardDeckSize);
+  assert.equal(Number(capture(/your Archive starts with (\d+) cards\./)), archiveFormat.standardArchiveSize);
+  assert.equal(archiveFormat.standardDeckSize, archiveFormat.deckSize - 2);
   assert.match(rules, /put the top card of your Archive into your hand, then choose a card from your hand and put it on the bottom of your Archive/);
   assert.equal(archiveFormat.librarySize + archiveFormat.standardArchiveSize, archiveFormat.standardDeckSize);
-  assert.equal(Number(capture(/your Archive starts with (\d+) cards\./)), archiveFormat.solRingArchiveSize);
-  assert.equal(archiveFormat.solRingDeckSize, archiveFormat.standardDeckSize - 1);
-  assert.equal(archiveFormat.librarySize + archiveFormat.solRingArchiveSize, archiveFormat.solRingDeckSize);
 });
 
-test("setup places optional Sol Ring before shuffling and keeps the full seven", () => {
-  const setup = read("../RULES.md").split("## 2. Setup")[1].split("## 3.")[0];
+test("every deck includes Sol Ring and puts it into play before the split", () => {
+  const rules = read("../RULES.md");
+  assert.match(rules, /Every deck must include Sol Ring/);
+  const setup = rules.split("## 2. Setup")[1].split("## 3.")[0];
   const steps = setup.trim().split(/^\d+\. /m).slice(1);
   assert.equal(steps.length, 4);
-  assert.match(steps[0], /If your deck includes Sol Ring, you may put it onto the battlefield/);
+  assert.match(steps[0], /command zone and your deck’s Sol Ring onto the battlefield/);
   assert.match(steps[1], /Shuffle all remaining cards/);
   assert.match(steps[2], /Library.*face down as your \*\*Archive/);
   assert.match(steps[3], /Draw seven cards from your Library.*No mulligans/);
+  assert.match(steps[3], /Starting on your first turn.*Exchange at sorcery speed/);
   assert.equal(archiveFormat.mulligans, 0);
 });
 

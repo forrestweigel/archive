@@ -247,10 +247,6 @@ h2 {
   margin-bottom: 5cqi;
   font: 700 clamp(16px, 4cqi, 24px)/1.15 var(--font-gotham-narrow);
 }
-.deck-split th:first-child {
-  width: 26%;
-  text-align: left;
-}
 .deck-split thead th {
   padding-bottom: 3cqi;
   font-size: clamp(10px, 2.4cqi, 13px);
@@ -259,41 +255,31 @@ h2 {
 }
 .deck-split thead svg {
   margin: 0 auto 1.5cqi;
-  width: 7cqi;
-  height: 7cqi;
+  width: 9cqi;
+  height: 9cqi;
   stroke-width: 1.5;
   color: var(--primary);
 }
 .deck-split tbody tr {
   border-top: 1px solid var(--border);
 }
-.deck-split tbody th {
-  font: 700 clamp(14px, 3.6cqi, 22px)/1.15 var(--font-gotham-narrow);
-  text-wrap: balance;
-}
 .deck-split td {
   position: relative;
   padding-block: 3cqi;
-  font: 900 11cqi/1 var(--font-gotham-narrow);
+  font: 900 14cqi/1 var(--font-gotham-narrow);
 }
 .deck-split td svg {
   position: absolute;
   top: 50%;
   right: 0;
   transform: translate(50%, -50%);
-  width: 4.5cqi;
-  height: 4.5cqi;
+  width: 6cqi;
+  height: 6cqi;
   color: var(--muted-foreground);
 }
 .section-dark {
   background: #1f1f1f;
   color: #f1f1f1;
-}
-.section-dark .section-heading > p {
-  color: #ababab;
-}
-.section-dark .eyebrow {
-  color: #fff;
 }
 .mechanic-card {
   background: #2b2b2b;

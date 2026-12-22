@@ -4,13 +4,13 @@ import type { Metadata } from "next";
 export const siteUrl = "https://playarchivemtg.com";
 export const siteTitle = "Archive: SHUFFLE. SPLIT. PLAY.";
 export const siteDescription =
-  `Play your existing Commander deck at ${archiveFormat.startingLife} life. The top ${archiveFormat.librarySize} cards of your shuffled deck form your Library. The rest form your face-down Archive.`;
+  `Bring a Commander deck with Sol Ring. Start at ${archiveFormat.startingLife} life with Sol Ring in play and a ${archiveFormat.librarySize}-card Library. Use Exchange from your first turn to adjust your hand.`;
 
 const shareImage = {
-  url: "/brand/share-card.png?v=3ac1c32d",
+  url: "/brand/share-card.png?v=5bbc59de",
   width: 1200,
   height: 630,
-  alt: `Archive. SHUFFLE. SPLIT. PLAY. A Commander variant for your existing deck. ${archiveFormat.librarySize}-card Library, ${archiveFormat.startingLife} starting life, ${archiveFormat.mulligans} mulligans.`,
+  alt: `Archive. SHUFFLE. SPLIT. PLAY. A Commander variant. Sol Ring is required and starts in play. ${archiveFormat.librarySize}-card Library, ${archiveFormat.startingLife} starting life, ${archiveFormat.mulligans} mulligans.`,
 };
 
 export function createPageMetadata({
