@@ -29,8 +29,9 @@ export function ReferenceCard() {
           </div>
           <SetupSteps />
           <DeckSplit />
-          <p className="reference-footer">
-            All other Commander rules apply.<br /><a href="https://playarchivemtg.com" className="underline underline-offset-4">https://playarchivemtg.com</a>
+          <p className="reference-footer flex flex-wrap justify-between gap-x-3">
+            All other Commander rules apply.
+            <a href="https://playarchivemtg.com" className="underline underline-offset-4">https://playarchivemtg.com</a>
           </p>
         </section>
         <section className="reference-sheet">

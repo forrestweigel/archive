@@ -6,7 +6,7 @@ const fields = [
   ["duration", "Game duration (minutes)", 5],
   ["exchanges", "Exchanges", 500],
   ["solRing", "Sol Ring in the first few turns", 500],
-  ["exchangeChoices", "Exchange and opening hands", 3000],
+  ["exchangeChoices", "Mulligans and Exchange", 3000],
   ["ending", "Game ending", 1000],
   ["notes", "Enjoyment, rules questions, and other feedback", 5000],
 ] as const;

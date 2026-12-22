@@ -21,7 +21,7 @@ A normal Commander deck is transformed at game setup:
 - Put Sol Ring from the deck onto the battlefield before shuffling the rest.
 - 50 become the player's Library.
 - The rest form the face-down Archive.
-- Everyone draws seven cards. No mulligans.
+- Draw seven. On a mulligan, reshuffle the hand, Library and Archive together, repeat the split and draw seven again.
 - Players start at 30 life.
 
 The random 50-card Library means the same Commander deck can produce substantially different games.
@@ -47,7 +47,9 @@ The format should remain easy to explain and physically easy to play.
 
 ## Signature mechanics
 
-Keep the four setup steps together in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven and keep them. No mulligans. Explain how Exchange helps players adjust a rough opening hand at sorcery speed starting on their first turn. Never offer a pregame Exchange or guarantee a useful card. Players start at 30 life.
+Keep setup in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven. Players start at 30 life.
+
+On each optional mulligan, shuffle the hand, Library and Archive together, repeat the split and draw a fresh seven. Sol Ring and commanders stay in place. Apply normal mulligan rules. The first multiplayer mulligan is free. Put cards on the bottom of the Library only after keeping, one per mulligan that counted. Exchange is a separate action available during play.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 
@@ -169,7 +171,7 @@ A first-time visitor should understand Archive in this order:
 2. **Bring a legal Commander deck with Sol Ring.**
 3. **Understand why Archive exists: its six design goals.**
 4. **Put Sol Ring onto the battlefield before shuffling and splitting.**
-5. **Start at 30 life and draw seven with no mulligans.**
+5. **Start at 30 life, draw seven and explain how to mulligan.**
 6. **Learn Exchange.**
 7. **Everything else follows normal Commander rules.**
 
@@ -185,7 +187,7 @@ Do not bury this below extensive explanation.
 
 ### Home / How to Play
 
-Fast onboarding with a brief statement of purpose, setup diagram, starting life, required Sol Ring and Exchange. On desktop, stack the explanation of Archive access and no mulligans next to the Exchange card. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
+Fast onboarding with a brief statement of purpose, setup diagram, starting life, required Sol Ring and Exchange. On desktop, stack the explanation of Archive access and an Exchange example next to the Exchange card. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
 
 ### Rules & Reference
 
@@ -206,7 +208,7 @@ Collect structured feedback useful for Alpha development. Useful fields may incl
 - Player count
 - Approximate game duration
 - Number or frequency of Exchanges
-- How Sol Ring affected early turns and how Exchange helped with opening hands
+- How Sol Ring, mulligans and Exchange affected early turns
 - How the game ended
 - Whether the smaller Library materially affected the game
 - Rules confusion encountered
@@ -227,7 +229,7 @@ Front:
 
 - Supplied Archive logo, with **SHUFFLE. SPLIT. PLAY.** readable when space allows
 - Alpha designation
-- Four setup steps from `RULES.md`, including the required Sol Ring start and no mulligans
+- The setup steps from `RULES.md`, including the required Sol Ring start and optional mulligans
 - Shared deck diagram with the one-commander split
 - Starting Life: 30
 - `All other Commander rules apply.`

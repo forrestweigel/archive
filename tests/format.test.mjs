@@ -29,13 +29,20 @@ test("every deck includes Sol Ring and puts it into play before the split", () =
   assert.match(rules, /Every deck must include Sol Ring/);
   const setup = rules.split("## 2. Setup")[1].split("## 3.")[0];
   const steps = setup.trim().split(/^\d+\. /m).slice(1);
-  assert.equal(steps.length, 4);
+  assert.equal(steps.length, 5);
   assert.match(steps[0], /command zone and your deck’s Sol Ring onto the battlefield/);
   assert.match(steps[1], /Shuffle all remaining cards/);
   assert.match(steps[2], /Library.*face down as your \*\*Archive/);
-  assert.match(steps[3], /Draw seven cards from your Library.*No mulligans/);
-  assert.match(steps[3], /Starting on your first turn.*Exchange at sorcery speed/);
-  assert.equal(archiveFormat.mulligans, 0);
+  assert.match(steps[3], /Draw seven cards from your Library/);
+});
+
+test("mulligans repeat the split and reduce the kept hand only after free mulligans", () => {
+  const rules = read("../RULES.md");
+  assert.match(rules, /Each time you mulligan, shuffle your hand, Library and Archive together\. Repeat the split and draw seven again/);
+  assert.match(rules, /Sol Ring stays on the battlefield/);
+  assert.match(rules, /In multiplayer, your first mulligan is free/);
+  assert.equal(archiveFormat.freeMultiplayerMulligans, 1);
+  assert.match(rules, /For each mulligan that wasn’t free, put one card from your kept hand on the bottom of your Library/);
 });
 
 test("generated share-card HTML is current", () => {
@@ -45,9 +52,9 @@ test("generated share-card HTML is current", () => {
 
 test("share-card rendering uses supplied format values and escapes release labels", () => {
   const html = renderShareCard(read("../scripts/share-card.template.html"), {
-    ...archiveFormat, librarySize: 51, mulligans: 1, startingLife: 31, release: "Test <release>",
+    ...archiveFormat, librarySize: 51, freeMultiplayerMulligans: 2, startingLife: 31, release: "Test <release>",
   });
-  for (const number of [51, 1, 31]) assert.ok(html.includes(`<strong>${number}</strong>`));
+  for (const number of [51, 2, 31]) assert.ok(html.includes(`<strong>${number}</strong>`));
   assert.ok(html.includes("ARCHIVE TEST &lt;RELEASE&gt;"));
   assert.throws(() => renderShareCard("{{unknown}}"), /Unknown share-card field/);
 });

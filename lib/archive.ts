@@ -40,8 +40,12 @@ export const faqs = [
     `No. The Library always gets the top ${archiveFormat.librarySize} cards. With one commander, the remaining ${archiveFormat.standardArchiveSize} cards form your Archive. With more commanders, fewer cards remain.`,
   ],
   [
-    "Why are there no mulligans?",
-    "Everyone keeps their opening seven. Exchange lets you adjust a rough hand one card at a time, starting on your first turn. For example, if you need a land, you can see what you get from your Archive before deciding which card to put back.",
+    "Do I shuffle my Archive back in when I mulligan?",
+    `Yes. Each time, shuffle your hand, Library and Archive together. Take the top ${archiveFormat.librarySize} cards as your new Library and put the rest face down as your Archive. Draw seven again. Sol Ring stays on the battlefield and your commanders stay in the command zone.`,
+  ],
+  [
+    "Is the first mulligan free?",
+    "Yes, in multiplayer. You draw seven each time. Once you keep, put one card from your hand on the bottom of your Library for each mulligan that counted. For example, after two multiplayer mulligans, put one card back and keep six.",
   ],
   [
     "Can I search or look through my Archive?",

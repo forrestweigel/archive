@@ -107,7 +107,7 @@ export function FeedbackForm() {
         </div>
         <div>
           <label htmlFor="exchangeChoices" className="form-label">
-            How did Exchange affect the way you played your opening hand without mulligans?
+            How did mulligans and Exchange affect your opening turns?
           </label>
           <Textarea
             id="exchangeChoices"

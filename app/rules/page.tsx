@@ -51,19 +51,19 @@ export default function Rules() {
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>A one-land opening hand</CardTitle>
+              <CardTitle>Two mulligans in multiplayer</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm leading-7 text-muted-foreground">
               <p>
-                Your opening seven include just one land. Sol Ring is already on
-                the battlefield, but you need colored mana. You keep your hand
-                and use Exchange in your first main phase with the stack empty.
+                You draw a one-land hand and take your free mulligan. Leave Sol
+                Ring on the battlefield and your commander in the command zone.
+                Shuffle your hand, Library and Archive together, split again
+                and draw seven.
               </p>
               <p>
-                Put the top card of your Archive into your hand. If it’s a land
-                you need, keep it and put an expensive spell on the bottom of your
-                Archive. If the new card doesn’t help, you can put it back on the
-                bottom and try again on your next turn.
+                You mulligan again. Repeat the shuffle and split, then draw a
+                fresh seven. You keep this hand, so choose one card to put on
+                the bottom of your Library. You start with six cards in hand.
               </p>
             </CardContent>
           </Card>

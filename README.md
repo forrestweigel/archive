@@ -33,9 +33,9 @@ No database is required. Feedback email delivery requires the server settings be
 
 Read `AGENTS.md` and `.agents/skills/archive-format/SKILL.md` before changing
 rules or presentation. Keep homepage summaries and the FAQ consistent with
-`RULES.md`. The homepage and reference card share the four setup steps from
-section 2 and the same one-commander split diagram. The reference and text
-download also read the Archive and Exchange sections from that file. Run
+`RULES.md`. The homepage and reference card share the setup and mulligan
+instructions from section 2 and the same one-commander split diagram. The
+reference and text download also read the Archive and Exchange sections from that file. Run
 `npm test` to check setup, shared format values and Exchange order.
 
 The hero and resource cards use owner-supplied fantasy artwork; navigation,

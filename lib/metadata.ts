@@ -7,10 +7,10 @@ export const siteDescription =
   `Bring a Commander deck with Sol Ring. Start at ${archiveFormat.startingLife} life with Sol Ring in play and a ${archiveFormat.librarySize}-card Library. Use Exchange from your first turn to adjust your hand.`;
 
 const shareImage = {
-  url: "/brand/share-card.png?v=5bbc59de",
+  url: "/brand/share-card.png?v=6d61f972",
   width: 1200,
   height: 630,
-  alt: `Archive. SHUFFLE. SPLIT. PLAY. A Commander variant. Sol Ring is required and starts in play. ${archiveFormat.librarySize}-card Library, ${archiveFormat.startingLife} starting life, ${archiveFormat.mulligans} mulligans.`,
+  alt: `Archive. SHUFFLE. SPLIT. PLAY. A Commander variant. Sol Ring is required and starts in play. ${archiveFormat.librarySize}-card Library, ${archiveFormat.startingLife} starting life, ${archiveFormat.freeMultiplayerMulligans} free mulligan in multiplayer.`,
 };
 
 export function createPageMetadata({

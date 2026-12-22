@@ -47,7 +47,7 @@ test("sends the complete report only to the configured recipient, with stable re
   assert.match(email.text, /Players: 4/);
   assert.match(email.text, /Game duration \(minutes\): 60/);
   assert.match(email.text, /Exchanges: Often/);
-  assert.match(email.text, /Exchange and opening hands: Found a land/);
+  assert.match(email.text, /Mulligans and Exchange: Found a land/);
   assert.match(email.text, /Sol Ring in the first few turns: Faster starts/);
   assert.match(email.text, /Game ending: Combat/);
   assert.match(email.text, /Good game/);

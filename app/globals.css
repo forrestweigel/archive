@@ -702,19 +702,28 @@ h2 {
     gap: 8px;
   }
   .reference-sheet .deck-split {
-    max-width: 375px;
-    margin-top: 16px;
+    max-width: 350px;
+    margin-top: 12px;
+  }
+  .reference-sheet .deck-split caption {
+    margin-bottom: 8px;
+  }
+  .reference-sheet .deck-split td {
+    padding-block: 5px;
   }
   .reference-setup-heading {
     margin-block: 12px;
     padding-bottom: 8px;
   }
   .reference-sheet .setup-steps ol {
-    gap: 0.55em;
-    line-height: 1.4;
+    gap: 0.45em;
+    line-height: 1.35;
+  }
+  .reference-sheet .setup-steps li > strong:first-child {
+    margin-bottom: 0.1em;
   }
   .reference-footer {
-    margin-top: 12px;
+    margin-top: 8px;
   }
   .reference-mechanic-heading {
     margin-top: 16px;

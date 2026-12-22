@@ -120,7 +120,9 @@ Capitalize defined format terms consistently:
 - Exchange
 - Sol Ring
 
-Keep the four setup steps together in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven and keep them. No mulligans. Explain how Exchange helps players adjust a rough opening hand at sorcery speed starting on their first turn. Never offer a pregame Exchange or guarantee a useful card. Players start at 30 life.
+Keep setup in play order. Every deck must include Sol Ring among its 100 cards. Put commanders in the command zone and Sol Ring onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven. Players start at 30 life.
+
+On each optional mulligan, shuffle the hand, Library and Archive together, repeat the split and draw a fresh seven. Sol Ring and commanders stay in place. Apply normal mulligan rules. The first multiplayer mulligan is free. Put cards on the bottom of the Library only after keeping, one per mulligan that counted. Exchange is a separate action available during play.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 

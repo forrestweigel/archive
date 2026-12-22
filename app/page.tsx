@@ -80,7 +80,7 @@ export default function Home() {
             <h2 id="using-archive" className="text-balance">USING YOUR ARCHIVE</h2>
             <p className="mt-5 max-w-prose leading-7 text-white/80">
               Keep your Archive face down and separate from your Library.
-              Exchange is the only way to access its cards. Your Archive
+              During play, use Exchange to access its top card. Your Archive
               won’t refill an empty Library.
             </p>
           </div>
@@ -99,11 +99,11 @@ export default function Home() {
             </CardContent>
           </Card>
           <div className="lg:self-start">
-            <h3 className="text-2xl">Why no mulligans?</h3>
+            <h3 className="text-2xl">Short on lands?</h3>
             <p className="mt-2 max-w-prose leading-7 text-white/80">
-              Exchange lets you work on a rough opening hand from your first turn.
-              Short on lands? If the top card of your Archive is a land you need,
-              keep it and put an expensive spell on the bottom.
+              You can use Exchange in your first main phase before playing a land.
+              If you find a land you need, keep it and put an expensive spell
+              on the bottom of your Archive.
             </p>
             <Link href="/rules" className="text-link mt-6">
               Read the complete rules <ArrowUpRight />
@@ -140,7 +140,7 @@ export default function Home() {
                 artwork: animalBand,
                 position: "center 60%",
                 title: "Frequently asked questions",
-                text: "Sol Ring, opening hands, Exchange and an empty Library.",
+                text: "Sol Ring, mulligans, Exchange and an empty Library.",
                 href: "/faq",
                 cta: "Read the FAQ",
               },

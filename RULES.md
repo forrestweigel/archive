@@ -19,7 +19,10 @@ Each player begins the game with **30 life**.
 3. **Split**
    Take the top 50 cards as your **Library** without looking at them. Place the rest face down as your **Archive**.
 4. **Draw**
-   Draw seven cards from your Library and keep them. **No mulligans.** Starting on your first turn, you can use Exchange at sorcery speed to improve your hand one card at a time.
+   Draw seven cards from your Library.
+5. **Mulligan (optional)**
+   Each time you mulligan, shuffle your hand, Library and Archive together. Repeat the split and draw seven again. Sol Ring stays on the battlefield.
+   Normal mulligan rules apply. In multiplayer, your first mulligan is free. For each mulligan that wasn’t free, put one card from your kept hand on the bottom of your Library.
 
 ## 3. The Archive
 
