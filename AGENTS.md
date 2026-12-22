@@ -61,7 +61,7 @@ Archive has six design goals:
 1. Increase variety between games.
 2. Weaken decks that rely on a single plan.
 3. Speed up games.
-4. Normalize power levels between decks.
+4. Raise and normalize power levels so decks can play closer to their peak.
 5. Help players overcome both mana flood and mana starvation.
 6. Require no rebuilding: use existing legal Commander decks and just play.
 
@@ -83,7 +83,7 @@ The defining setup visual is:
 
 `99 cards → 50-card Library + 49-card Archive`
 
-Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Keep this clarification general; do not enumerate edge cases.
+Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Label the diagram as standard and explain how setting aside Sol Ring affects the split.
 
 ## Planned site areas
 
@@ -117,11 +117,12 @@ Capitalize defined format terms consistently:
 
 - Archive
 - Library
-- Discovery
 - Exchange
-- Research
+- Sol Ring
 
-Discovery applies when a Library search finds zero cards. Exchange and Research are each available once during each of your turns, as a sorcery, with separate limits. Research costs 3 mana of any type: look at the top Archive card, then put it on the bottom or leave it on top. Research does not put a card into hand. Discovery and Exchange put the top Archive card into hand without drawing it.
+Keep 30 life. Before shuffling, a player whose deck includes Sol Ring may set it aside. Split 50 into the Library and the rest into the Archive (48 with one commander and Sol Ring set aside). Take Sol Ring plus six from the Library if selected, otherwise draw seven. On every mulligan recombine hand, Library and Archive, choose again, shuffle and repeat the split. The first multiplayer mulligan is free. Sol Ring may go on the bottom of the Library when reducing a kept hand.
+
+Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 
 Use concise explanations. The homepage should teach the format quickly; `RULES.md` should drive the detailed rules page and FAQ.
 

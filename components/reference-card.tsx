@@ -22,10 +22,10 @@ export function ReferenceCard() {
             <p className="eyebrow mt-4 text-primary">{archiveFormat.release.toUpperCase()}</p>
             <h2 className="reference-setup-heading">Set up your game</h2>
             <div className="reference-commander">
-              <p>Put your commander or commanders in the command zone. Shuffle the remaining cards.</p>
+              <p>Put your commander or commanders in the command zone. If your deck includes Sol Ring, you may set it aside. Shuffle the rest. Standard split without setting a card aside:</p>
             </div>
             <SetupDiagram />
-            <p className="reference-split-note">Take the top {archiveFormat.librarySize} without looking at or choosing cards. Place the remaining {archiveFormat.standardArchiveSize} cards face down as your Archive.</p>
+            <p className="reference-split-note">Take the top {archiveFormat.librarySize} without looking at or choosing cards. Place all remaining cards face down as your Archive.</p>
             <div className="reference-life">
               <strong className="reference-life-total">{archiveFormat.startingLife}</strong>
               <div><h3>Starting life</h3><p>Continue normal Commander setup.</p></div>
@@ -38,22 +38,16 @@ export function ReferenceCard() {
             </p>
           </section>
           <section className="reference-sheet">
-            <h3>Discovery</h3>
-            <MechanicDiagram type="discovery" />
+            <h3>Opening hands and mulligans</h3>
             <div className="prose-rules">
               <Markdown>{getRuleSection(3)}</Markdown>
             </div>
             <h3 className="reference-mechanic-heading">
               Exchange
             </h3>
-            <MechanicDiagram type="exchange" />
+            <MechanicDiagram />
             <div className="prose-rules">
               <Markdown>{getRuleSection(4)}</Markdown>
-            </div>
-            <h3 className="reference-mechanic-heading">Research</h3>
-            <MechanicDiagram type="research" />
-            <div className="prose-rules">
-              <Markdown>{getRuleSection(5)}</Markdown>
             </div>
             <p className="reference-footer">
               <a href="https://playarchivemtg.com" className="underline underline-offset-4">https://playarchivemtg.com</a>

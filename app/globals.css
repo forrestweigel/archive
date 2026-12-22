@@ -378,35 +378,6 @@ h2 {
   padding: 0;
   margin: 0;
 }
-.search-steps {
-  display: grid;
-  gap: 24px;
-}
-.search-trigger {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  font-size: 13px;
-  line-height: 1.5;
-}
-.search-trigger svg {
-  width: 24px;
-  height: 24px;
-  flex-shrink: 0;
-}
-@media (min-width: 1024px) {
-  .mechanics-grid > .mechanic-card {
-    display: grid;
-    grid-row: span 4;
-    grid-template-rows: subgrid;
-  }
-  .mechanic-card > [data-slot="card-content"] {
-    display: grid;
-    grid-row: span 3;
-    grid-template-rows: subgrid;
-  }
-}
 @media (max-width: 380px) {
   .card-movement {
     gap: 8px;
@@ -843,9 +814,12 @@ h2 {
   .reference-sheet .prose-rules p {
     margin-block: 8px;
   }
-  .reference-sheet .mechanic-diagram {
-    /* The rules already describe each movement; leave room for all three mechanics. */
-    display: none;
+  .reference-sheet .exchange-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .reference-sheet .movement-icons {
+    gap: 8px;
   }
   .reference-sheet .setup-diagram {
     max-height: 150px;

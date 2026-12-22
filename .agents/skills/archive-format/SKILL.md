@@ -18,7 +18,7 @@ For exact gameplay rules, always read the repository-root `RULES.md`. `RULES.md`
 A normal Commander deck is transformed at game setup:
 
 - The commander or commanders go in the command zone as normal.
-- All remaining deck cards are shuffled.
+- Optionally set aside Sol Ring if present, then shuffle the rest.
 - 50 become the player's Library.
 - 49 cards become the player's face-down Archive in the standard split.
 - Players start at 30 life.
@@ -32,13 +32,13 @@ Archive has six design goals:
 1. Increase variety between games.
 2. Weaken decks that rely on a single plan.
 3. Speed up games.
-4. Normalize power levels between decks.
+4. Raise and normalize power levels so decks can play closer to their peak.
 5. Help players overcome both mana flood and mana starvation.
 6. Require no rebuilding: use existing legal Commander decks and just play.
 
 These address repetitive play, reliance on exact-card plans, long games, power gaps, mana problems, and the burden of rebuilding. No rebuilding is a goal in its own right, not merely a constraint.
 
-The random Library split is intended to increase variety, weaken reliable access to tutors' targets and linear packages, and narrow power gaps. The smaller Library and 30 starting life are intended to help games end. Exchange gives players another chance at a useful card when flooded or starved for mana; it does not guarantee a land or nonland card. Discovery provides a fallback for unsuccessful searches. Research lets players spend three mana to look at the top Archive card and put it on the bottom or leave it on top, helping prepare a later Exchange or Discovery.
+The split disrupts linear plans. Optional Sol Ring aims to bring decks closer to their peak and narrow power gaps. Exchange can help with flood or starvation without guaranteeing a particular card.
 
 Keep design intentions separate from demonstrated outcomes. Alpha playtesting explores whether and how consistently these goals are achieved; do not promise equal power, shorter games, or freedom from mana problems. Improvisation and adapting to available cards support the goals, but should not replace the explanation of why Archive exists.
 
@@ -46,29 +46,9 @@ The format should remain easy to explain and physically easy to play.
 
 ## Signature mechanics
 
-### Discovery
+Keep 30 life. Before shuffling, a player whose deck includes Sol Ring may set it aside. Split 50 into the Library and the rest into the Archive (48 with one commander and Sol Ring set aside). Take Sol Ring plus six from the Library if selected, otherwise draw seven. On every mulligan recombine hand, Library and Archive, choose again, shuffle and repeat the split. The first multiplayer mulligan is free. Sol Ring may go on the bottom of the Library when reducing a kept hand.
 
-When a Library search finds zero cards, the player puts the top card of their Archive into their hand.
-
-This gives unsuccessful searches a format-specific fallback without allowing players to look through or select cards from the Archive.
-
-### Exchange
-
-Once during each of their turns, as a sorcery, a player may put a card from their hand on the bottom of their Archive. If they do, they put the top card of their Archive into their hand.
-
-Conceptually:
-
-`HAND → bottom of ARCHIVE`
-
-`top of ARCHIVE → HAND`
-
-Exchange is a one-for-one exchange. It keeps the Archive central to gameplay. Research can help prepare the top card before an Exchange.
-
-### Research
-
-Once during each of their turns, as a sorcery, a player may pay 3 mana of any type. If they do, they look at the top card of their Archive and may put it on the bottom of their Archive or leave it on top. Research does not put a card into hand.
-
-Exchange and Research each have their own once-per-turn limit, so both may be used in the same turn. Discovery and Exchange put cards into hand without drawing them. Research only lets the player inspect the top Archive card and choose whether to keep it there or put it on the bottom. Do not use the Magic keyword scry as a substitute for this explicit Archive rule; ordinary scry affects the Library.
+Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 
 ## Design principles
 
@@ -80,7 +60,7 @@ Archive's strongest onboarding benefit is that it requires no special deckbuildi
 
 ### The Archive stays face down
 
-Discovery and Exchange take the top Archive card rather than searching the pile. Research is the specific exception that lets a player look at the top card and put it on the bottom or leave it on top. Do not introduce browsing, revealing, tutoring, or other ways to rearrange the Archive.
+Exchange takes only the top card. Do not introduce browsing or searching the Archive.
 
 ### Variance is intentional
 
@@ -104,16 +84,9 @@ The face-down pile of 49 cards in the standard setup. It is separate from the Li
 **Library**  
 The Library always starts with 50 cards from the shuffled deck during Archive setup, before normal Commander setup continues.
 
-**Discovery**
+**Exchange**
 
-The Archive rule that applies when a Library search finds zero cards.
-
-**Exchange**  
-The once-per-turn sorcery-speed format action that puts a card from hand on the bottom of the Archive and moves the top Archive card into hand.
-
-**Research**
-
-The once-per-turn sorcery-speed format action that costs 3 mana of any type and lets the player look at the top Archive card, then put it on the bottom or leave it on top. It has a separate limit from Exchange.
+Take the top Archive card into hand before choosing a card to put back on the bottom.
 
 **Alpha**  
 The current public release designation. Prefer `Archive Alpha` when context is needed.
@@ -194,18 +167,16 @@ A first-time visitor should understand Archive in this order:
 1. **Archive is a Commander variant.**
 2. **Use the Commander deck you already have.**
 3. **Understand why Archive exists: its six design goals.**
-4. **Put your commander or commanders in the command zone, shuffle the remaining deck, and take 50 cards as your Library. The remaining 49 cards become your Archive.**
-5. **Start at 30 life.**
-6. **Learn Discovery.**
-7. **Learn Exchange.**
-8. **Learn Research.**
-9. **Everything else follows normal Commander rules.**
+4. **Explain optional Sol Ring before the standard split.**
+5. **Start at 30 life and explain opening hands and mulligans.**
+6. **Learn Exchange.**
+7. **Everything else follows normal Commander rules.**
 
 The visual centerpiece should be the setup transformation:
 
 `99 → 50 LIBRARY + 49 ARCHIVE`
 
-Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Keep this clarification general; do not enumerate edge cases.
+Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Label the diagram as standard and explain how setting aside Sol Ring affects the split.
 
 Do not bury this below extensive explanation.
 
@@ -213,7 +184,7 @@ Do not bury this below extensive explanation.
 
 ### Home / How to Play
 
-Fast onboarding with a brief statement of purpose, setup diagram, starting life, and the three Archive mechanics. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
+Fast onboarding with a brief statement of purpose, setup diagram, starting life, optional Sol Ring and Exchange. Keep the hero paragraph close to its existing length; use the setup section for the numbers rather than repeating them in the hero.
 
 ### Rules & Reference
 
@@ -234,8 +205,7 @@ Collect structured feedback useful for Alpha development. Useful fields may incl
 - Player count
 - Approximate game duration
 - Number or frequency of Exchanges
-- Number or frequency of Research uses
-- Whether Discovery occurred and mattered
+- Sol Ring starts and how seeing a card first affected Exchange decisions
 - How the game ended
 - Whether the smaller Library materially affected the game
 - Rules confusion encountered
@@ -264,9 +234,8 @@ Front:
 
 Back:
 
-- Discovery
+- Opening hands and mulligans
 - Exchange
-- Research
 
 Use large readable typography and simple visual sequences. Avoid excessive numbered steps, repeated reminders, or explanations of ordinary Commander rules.
 

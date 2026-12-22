@@ -1,5 +1,10 @@
 # Archive release history
 
+## Alpha Revision 4
+
+- Exchange is now the only Archive action. Take the top card into hand before deciding what to put back. Removed Discovery and Research.
+- Added an optional Sol Ring opening hand. On each mulligan, choose again and repeat the split.
+
 ## Alpha Revision 3
 
 - Changed Research from taking the top Archive card into hand to looking at it and choosing whether to leave it on top or put it on the bottom. Reduced its cost from 4 to 3 mana of any type; it remains once during each of your turns, as a sorcery.

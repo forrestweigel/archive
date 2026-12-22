@@ -18,7 +18,8 @@ test("presentation values agree with the canonical rules", () => {
   assert.equal(Number(capture(/top (\d+) cards your \*\*Library\*\*/)), archiveFormat.librarySize);
   assert.equal(Number(capture(/begins the game with \*\*(\d+) life\*\*/)), archiveFormat.startingLife);
   assert.equal(Number(capture(/usually (\d+) cards/)), archiveFormat.standardArchiveSize);
-  assert.equal(Number(capture(/you may pay (\d+) mana of any type/)), archiveFormat.researchManaCost);
+  assert.match(rules, /put the top card of your Archive into your hand, then choose a card from your hand and put it on the bottom of your Archive/);
+  assert.match(rules, /On each mulligan, combine your hand, Library and Archive/);
   assert.equal(archiveFormat.librarySize + archiveFormat.standardArchiveSize, archiveFormat.standardDeckSize);
 });
 

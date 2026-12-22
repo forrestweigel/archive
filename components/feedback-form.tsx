@@ -96,23 +96,23 @@ export function FeedbackForm() {
           />
         </div>
         <div>
-          <label htmlFor="research" className="form-label">
-            How often did players use Research?
+          <label htmlFor="solRing" className="form-label">
+            How many players started with Sol Ring?
           </label>
           <Input
-            id="research"
-            name="research"
+            id="solRing"
+            name="solRing"
             maxLength={500}
             placeholder="A rough estimate is fine"
           />
         </div>
         <div>
-          <label htmlFor="search" className="form-label">
-            Did Discovery occur, and how did it affect the game?
+          <label htmlFor="exchangeChoices" className="form-label">
+            How did seeing the new card affect your Exchange decisions?
           </label>
           <Textarea
-            id="search"
-            name="search"
+            id="exchangeChoices"
+            name="exchangeChoices"
             maxLength={3000}
           />
         </div>

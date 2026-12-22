@@ -27,8 +27,8 @@ const goals = [
     text: "Commander games can run longer than the table wants. Archive aims for shorter games, making it easier to fit more games into the time players have.",
   },
   {
-    title: "Normalize power levels",
-    text: "Players can arrive with decks of varried strengths. Archive aims to narrow those power gaps so more players can meaningfully compete with the decks they bring.",
+    title: "Raise and normalize power levels",
+    text: "Archive aims to bring decks closer to their peak and narrow power gaps so more players can compete with the decks they bring.",
   },
   {
     title: "Help with mana flood and starvation",

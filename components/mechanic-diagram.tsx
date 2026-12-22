@@ -1,5 +1,4 @@
-import { ArrowRight, ChevronsDown, ChevronsUp, GalleryHorizontalEnd, Layers, SearchX } from "lucide-react";
-import { archiveFormat } from "@/lib/format.mjs";
+import { ArrowRight, GalleryHorizontalEnd, Layers } from "lucide-react";
 
 function CardMovement({
   from,
@@ -30,46 +29,13 @@ function CardMovement({
   );
 }
 
-export function MechanicDiagram({ type }: { type: "discovery" | "exchange" | "research" }) {
+export function MechanicDiagram() {
   return (
     <div className="mechanic-diagram">
-      {type === "exchange" ? (
-        <ol className="exchange-steps" aria-label="Exchange steps">
-          <li><CardMovement from="hand" instruction="1 · Put a card from your hand on the bottom of your Archive" /></li>
-          <li><CardMovement from="archive" instruction="2 · If you do, put the top card of your Archive into your hand" /></li>
-        </ol>
-      ) : (
-        <div className="search-steps">
-          <div className="search-trigger">
-            {type === "research" ? (
-              <span>Pay <strong>{archiveFormat.researchManaCost} mana of any type</strong></span>
-            ) : (
-              <>
-                <SearchX strokeWidth={1.5} aria-hidden="true" />
-                <span>Search finds <strong>zero cards</strong></span>
-              </>
-            )}
-          </div>
-          {type === "research" ? (
-            <div className="card-movement">
-              <span className="movement-instruction">Look at the top card of your Archive</span>
-              <div className="movement-icons">
-                <div className="movement-endpoint">
-                  <ChevronsUp strokeWidth={1.5} aria-hidden="true" />
-                  <span>Leave on top</span>
-                </div>
-                <span className="movement-instruction">or</span>
-                <div className="movement-endpoint">
-                  <ChevronsDown strokeWidth={1.5} aria-hidden="true" />
-                  <span>Put on bottom</span>
-                </div>
-              </div>
-            </div>
-          ) : (
-            <CardMovement from="archive" instruction="Take the top card of your Archive and put it in your hand" />
-          )}
-        </div>
-      )}
+      <ol className="exchange-steps" aria-label="Exchange steps">
+        <li><CardMovement from="archive" instruction="1 · Put the top card of your Archive into your hand" /></li>
+        <li><CardMovement from="hand" instruction="2 · Choose a card from your hand for the bottom of your Archive" /></li>
+      </ol>
     </div>
   );
 }

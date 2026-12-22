@@ -65,22 +65,19 @@ export default function Home() {
               <h2>SET UP YOUR GAME</h2>
             </div>
             <p>
-              Put your commander or commanders in the command zone, then shuffle
-              the remaining cards.
+              Put your commanders in the command zone. If your deck includes Sol Ring,
+              you may set it aside. Shuffle the rest. The diagram shows the standard split without setting a card aside.
             </p>
           </div>
           <DeckSplit />
           <div className="setup-caption">
             <p>
               Without looking at or choosing cards, take the top {archiveFormat.librarySize} as your
-              Library. Place the remaining {archiveFormat.standardArchiveSize} cards face down as your Archive.
+              Library. Place all remaining cards face down as your Archive.
             </p>
-            <div className="life-callout">
-              <span>{archiveFormat.startingLife}</span>
-              <div>
-                STARTING LIFE<small>Continue normal Commander setup.</small>
-              </div>
-            </div>
+            <p>If you set Sol Ring aside, start with it in hand and draw six. Otherwise, draw seven.
+              On each mulligan, recombine the piles and your hand, choose again and repeat the split.
+              Start at {archiveFormat.startingLife} life.</p>
           </div>
         </div>
       </section>
@@ -92,27 +89,9 @@ export default function Home() {
             </div>
             <p>
               Your Archive stays face down, separate from your Library.
-              Use Discovery and Exchange to access its cards, and Research to prepare the top card.
             </p>
           </div>
-          <div className="mechanics-grid grid gap-6 lg:grid-cols-3">
-            <Card className="mechanic-card">
-              <CardHeader>
-                <CardTitle>Discovery</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p>
-                  Whenever you search your Library and find{" "}
-                  <strong>zero cards</strong>, put the top card of your Archive
-                  into your hand.
-                </p>
-                <MechanicDiagram type="discovery" />
-                <p className="text-sm text-white/50">
-                  Finding one or more cards doesn&apos;t count. Normal Magic rules
-                  determine whether you may find zero.
-                </p>
-              </CardContent>
-            </Card>
+          <div className="mx-auto max-w-2xl">
             <Card className="mechanic-card">
               <CardHeader>
                 <CardTitle>Exchange</CardTitle>
@@ -120,30 +99,12 @@ export default function Home() {
               <CardContent>
                 <p>
                   <strong>Once during each of your turns</strong>, <strong>as a sorcery</strong>,
-                  you may put a card from your hand on the bottom of your
-                  Archive. If you do, put the top card of your Archive into
-                  your hand.
+                  you may put the top card of your Archive into your hand. Then choose any
+                  card in your hand and put it on the bottom of your Archive.
                 </p>
-                <MechanicDiagram type="exchange" />
+                <MechanicDiagram />
                 <p className="text-sm text-white/50">
-                  Exchange doesn&apos;t discard or exile the card.
-                </p>
-              </CardContent>
-            </Card>
-            <Card className="mechanic-card">
-              <CardHeader>
-                <CardTitle>Research</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p>
-                  <strong>Once during each of your turns</strong>, <strong>as a sorcery</strong>,
-                  you may pay <strong>{archiveFormat.researchManaCost} mana of any type</strong>.
-                  If you do, look at the top card of your Archive. You may put it
-                  on the bottom of your Archive or leave it on top.
-                </p>
-                <MechanicDiagram type="research" />
-                <p className="text-sm text-white/50">
-                  You may use both Research and Exchange during the same turn.
+                  You can put back the card you just received.
                 </p>
               </CardContent>
             </Card>
@@ -188,7 +149,7 @@ export default function Home() {
                 artwork: animalBand,
                 position: "center 60%",
                 title: "Frequently asked questions",
-                text: "Discovery, Exchange, Research, and an empty Library.",
+                text: "Sol Ring, mulligans, Exchange and an empty Library.",
                 href: "/faq",
                 cta: "Read the FAQ",
               },

@@ -51,32 +51,15 @@ export default function Rules() {
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>Discovery: Evolving Wilds</CardTitle>
+              <CardTitle>Sol Ring after two mulligans</CardTitle>
             </CardHeader>
-            <CardContent className="grid items-start gap-6 sm:grid-cols-[180px_1fr]">
-              <Image
-                src="/cards/evolving-wilds.webp"
-                alt="Evolving Wilds Magic card"
-                width={672}
-                height={936}
-                sizes="(max-width: 639px) 240px, 180px"
-                className="mx-auto h-auto w-full max-w-60 sm:max-w-none"
-              />
-              <div className="space-y-4 text-sm leading-7 text-muted-foreground">
-                <p>
-                  You already have enough lands. Tap and sacrifice Evolving
-                  Wilds to search your Library, choosing to find no basic
-                  land. This is legal even if basic lands remain in your
-                  Library, because the search specifies a kind of card.
-                </p>
-                <p>
-                  Finding zero cards gives you the top card of your Archive
-                  through Discovery. You still shuffle your Library as
-                  Evolving Wilds instructs. You trade the land on the
-                  battlefield for an unknown card in hand, which could still
-                  be another land.
-                </p>
-              </div>
+            <CardContent className="space-y-4 text-sm leading-7 text-muted-foreground">
+              <p>You draw seven, then take your free mulligan. Combine your hand,
+                Library and Archive. This time you set Sol Ring aside, shuffle,
+                split again and draw six to go with it.</p>
+              <p>You mulligan again and repeat the process. You choose Sol Ring
+                again and keep this hand. Put one card on the bottom of your
+                Library. That card can be Sol Ring.</p>
             </CardContent>
           </Card>
           <Card>
@@ -94,17 +77,14 @@ export default function Rules() {
               />
               <div className="space-y-4 text-sm leading-7 text-muted-foreground">
                 <p>
-                  Commander&apos;s Sphere is in your hand, but you don&apos;t
-                  need more mana. On your turn, at sorcery speed, use your
-                  Exchange for the turn: put the Sphere on the bottom of your
-                  Archive and put its top card into your hand.
+                  You have Commander&apos;s Sphere in hand and plenty of mana. During
+                  your main phase with the stack empty, use Exchange. Put the
+                  top card of your Archive into your hand.
                 </p>
                 <p>
-                  You replace the Sphere without spending three mana to cast
-                  it first. Unlike casting it and using its sacrifice ability,
-                  this moves it from your hand into your Archive and puts a
-                  card from your Archive into your hand. It isn&apos;t a
-                  sacrifice or a card draw.
+                  If it’s a removal spell you need, put the Sphere on the bottom
+                  of your Archive. If it’s another land, you can put that land
+                  back on the bottom instead.
                 </p>
               </div>
             </CardContent>
