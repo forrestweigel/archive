@@ -5,7 +5,7 @@ const fields = [
   ["players", "Players", 2],
   ["duration", "Game duration (minutes)", 5],
   ["exchanges", "Exchanges", 500],
-  ["solRing", "Sol Ring starts", 500],
+  ["solRing", "Players starting with Sol Ring in play", 500],
   ["exchangeChoices", "Exchange decisions", 3000],
   ["ending", "Game ending", 1000],
   ["notes", "Enjoyment, rules questions, and other feedback", 5000],

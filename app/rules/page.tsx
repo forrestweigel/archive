@@ -51,15 +51,19 @@ export default function Rules() {
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <Card>
             <CardHeader>
-              <CardTitle>Sol Ring after two mulligans</CardTitle>
+              <CardTitle>Starting with Sol Ring</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm leading-7 text-muted-foreground">
-              <p>You draw seven, then take your free mulligan. Combine your hand,
-                Library and Archive. This time you set Sol Ring aside, shuffle,
-                split again and draw six to go with it.</p>
-              <p>You mulligan again and repeat the process. You choose Sol Ring
-                again and keep this hand. Put one card on the bottom of your
-                Library. That card can be Sol Ring.</p>
+              <p>
+                You put your commander in the command zone and Sol Ring on the
+                battlefield. Shuffle the remaining {archiveFormat.solRingDeckSize} cards.
+                The top {archiveFormat.librarySize} form your Library and the
+                other {archiveFormat.solRingArchiveSize} form your Archive.
+              </p>
+              <p>
+                You draw seven cards and keep them. On your first turn, you can
+                tap Sol Ring for two colorless mana before playing a land.
+              </p>
             </CardContent>
           </Card>
           <Card>

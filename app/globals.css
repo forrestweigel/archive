@@ -203,98 +203,87 @@ h2 {
   line-height: 1.9;
   color: var(--muted-foreground);
 }
-.deck-split {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 54px;
-  padding: 35px 0 25px;
-}
-.deck-group {
-  text-align: center;
-  position: relative;
-}
-.deck-group > p {
-  font-size: 11px;
-  color: #696969;
-  margin-top: 23px;
-}
-.deck-stack {
-  position: relative;
-  width: 175px;
-  height: 220px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-.deck-stack span {
-  font-family: var(--font-gotham-narrow);
-  font-weight: 900;
-  font-size: 95px;
-  line-height: 1;
-}
-.deck-stack small {
-  font-size: 10px;
-  letter-spacing: 0.16em;
-  font-weight: 700;
-  margin-top: 10px;
-}
-.deck-icon {
-  width: 48px;
-  height: 48px;
-  margin-bottom: 16px;
-  flex-shrink: 0;
-  color: var(--primary);
-}
-.split-arrow,
-.split-plus {
-  color: #858585;
-  width: 27px;
-  margin-bottom: 40px;
-}
-.setup-caption {
-  margin-top: 35px;
-  border-top: 1px solid var(--border);
-  padding-top: 28px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 40px;
-}
-.setup-caption > p {
-  font-size: 12px;
-  line-height: 1.9;
-  max-width: 475px;
+.setup-steps ol {
+  display: grid;
+  gap: 1.5em;
+  font-size: 15px;
+  line-height: 1.65;
   color: var(--muted-foreground);
+  list-style: decimal;
+  padding-left: 2.5em;
 }
-.setup-caption strong {
+.setup-steps li {
+  padding-left: 0.65em;
+}
+.setup-steps li::marker {
+  color: var(--primary);
+  font: 900 1.45em/1 var(--font-gotham-narrow);
+}
+.setup-steps strong {
   color: var(--foreground);
 }
-.life-callout {
-  display: flex;
-  gap: 15px;
-  align-items: center;
-  flex-shrink: 0;
+.setup-steps li > strong:not(:first-child),
+.prose-rules li > strong:not(:first-child) {
+  white-space: nowrap;
 }
-.life-callout > span {
-  font-family: var(--font-gotham-narrow);
-  font-size: 58px;
-  color: var(--primary);
-  font-weight: 900;
-}
-.life-callout > div {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-.life-callout small {
+.setup-steps li > strong:first-child,
+.prose-rules li > strong:first-child {
   display: block;
-  font-size: 10px;
-  font-weight: 400;
-  letter-spacing: 0;
+  margin-bottom: 0.2em;
+  font: 700 1.4em/1.15 var(--font-gotham-narrow);
+}
+.deck-split {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+}
+.deck-split table {
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+}
+.deck-split caption {
+  margin-bottom: 5cqi;
+  font: 700 clamp(16px, 4cqi, 24px)/1.15 var(--font-gotham-narrow);
+}
+.deck-split th:first-child {
+  width: 26%;
+  text-align: left;
+}
+.deck-split thead th {
+  padding-bottom: 3cqi;
+  font-size: clamp(10px, 2.4cqi, 13px);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.deck-split thead svg {
+  margin: 0 auto 1.5cqi;
+  width: 7cqi;
+  height: 7cqi;
+  stroke-width: 1.5;
+  color: var(--primary);
+}
+.deck-split tbody tr {
+  border-top: 1px solid var(--border);
+}
+.deck-split tbody th {
+  font: 700 clamp(14px, 3.6cqi, 22px)/1.15 var(--font-gotham-narrow);
+  text-wrap: balance;
+}
+.deck-split td {
+  position: relative;
+  padding-block: 3cqi;
+  font: 900 11cqi/1 var(--font-gotham-narrow);
+}
+.deck-split td svg {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translate(50%, -50%);
+  width: 4.5cqi;
+  height: 4.5cqi;
   color: var(--muted-foreground);
-  margin-top: 5px;
 }
 .section-dark {
   background: #1f1f1f;
@@ -538,9 +527,6 @@ h2 {
   border: 1px solid var(--border);
   padding: 40px;
 }
-.reference-sheet h2 {
-  font-size: 35px;
-}
 .reference-sheet h3 {
   font-size: 26px;
   margin-bottom: 12px;
@@ -551,66 +537,21 @@ h2 {
 .reference-sheet .prose-rules p {
   margin-block: 12px;
 }
-.reference-sheet .reference-setup-heading {
+.reference-setup-heading {
   margin-block: 24px 18px;
-  font-size: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
 }
-.reference-commander {
+.reference-setup-heading h3 {
+  margin-bottom: 0;
+}
+.reference-sheet .setup-steps ol {
+  gap: 0.8em;
   font-size: 13px;
-  line-height: 1.7;
+  color: var(--foreground);
 }
-.setup-diagram {
-  display: block;
-  width: 100%;
-  height: auto;
+.reference-sheet .deck-split {
   margin-top: 24px;
-  color: #222;
-}
-.setup-diagram text {
-  fill: currentColor;
-  font-family: var(--font-open-sans), Arial, sans-serif;
-}
-.setup-diagram .setup-count {
-  font-family: var(--font-gotham-narrow), Arial, sans-serif;
-  font-size: 58px;
-  font-weight: 900;
-}
-.setup-label {
-  font-size: 13px;
-  font-weight: 700;
-}
-.setup-caption-text {
-  font-size: 12px;
-}
-.reference-split-note {
-  text-align: center;
-  font-size: 12px;
-  font-weight: 600;
-}
-.reference-life {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding-block: 20px;
-  margin-block: 22px;
-  border-block: 1px solid var(--border);
-}
-.reference-life-total {
-  flex-shrink: 0;
-  color: var(--primary);
-  font-family: var(--font-gotham-narrow), Arial, sans-serif;
-  font-size: 64px;
-  font-weight: 900;
-  line-height: 1;
-}
-.reference-life h3 {
-  font-size: 24px;
-  margin-bottom: 4px;
-}
-.reference-life p,
-.reference-reminder {
-  font-size: 12px;
-  line-height: 1.7;
 }
 .reference-mechanic-heading {
   border-top: 1px solid var(--border);
@@ -645,16 +586,6 @@ h2 {
   .shell {
     padding-inline: 28px;
   }
-  .deck-split {
-    gap: 25px;
-  }
-  .deck-stack {
-    width: 145px;
-    height: 190px;
-  }
-  .deck-stack span {
-    font-size: 80px;
-  }
   .hero-art::after {
     background: linear-gradient(90deg, rgb(10 16 12 / 94%), rgb(10 16 12 / 78%) 50%, rgb(10 16 12 / 20%));
   }
@@ -663,9 +594,6 @@ h2 {
   }
   .section-heading > p {
     max-width: 300px;
-  }
-  .setup-caption {
-    gap: 25px;
   }
   .section-pad {
     padding-block: 70px;
@@ -717,40 +645,6 @@ h2 {
   .section-heading > p {
     margin-top: 22px;
     max-width: none;
-  }
-  .deck-split {
-    gap: 10px;
-    padding-top: 20px;
-  }
-  .deck-stack {
-    width: clamp(64px, 21vw, 83px);
-    height: 120px;
-  }
-  .deck-icon {
-    width: 30px;
-    height: 30px;
-    margin-bottom: 10px;
-  }
-  .deck-stack span {
-    font-size: 52px;
-  }
-  .deck-stack small {
-    font-size: 7px;
-    letter-spacing: 0.05em;
-    margin-top: 7px;
-  }
-  .deck-group > p {
-    font-size: 8px;
-    max-width: clamp(64px, 21vw, 83px);
-  }
-  .split-arrow,
-  .split-plus {
-    width: 16px;
-    flex-shrink: 0;
-  }
-  .setup-caption {
-    flex-direction: column;
-    align-items: flex-start;
   }
   .section-pad {
     padding-block: 58px;
@@ -821,29 +715,24 @@ h2 {
   .reference-sheet .movement-icons {
     gap: 8px;
   }
-  .reference-sheet .setup-diagram {
-    max-height: 150px;
+  .reference-sheet .deck-split {
+    max-width: 375px;
     margin-top: 16px;
   }
-  .reference-sheet > img {
-    max-width: 250px;
+  .reference-setup-heading {
+    margin-block: 12px;
+    padding-bottom: 8px;
   }
-  .reference-sheet .reference-setup-heading {
-    margin-block: 16px 12px;
-  }
-  .reference-life {
-    margin-block: 16px;
-    padding-block: 12px;
+  .reference-sheet .setup-steps ol {
+    gap: 0.55em;
+    line-height: 1.4;
   }
   .reference-footer {
-    margin-top: 16px;
+    margin-top: 12px;
   }
   .reference-mechanic-heading {
     margin-top: 16px;
     padding-top: 16px;
-  }
-  .reference-sheet h2 {
-    font-size: 25pt;
   }
   .reference-sheet h3 {
     font-size: 18pt;
@@ -851,6 +740,6 @@ h2 {
   }
   @page {
     size: A4 landscape;
-    margin: 14mm;
+    margin: 12mm;
   }
 }

@@ -15,12 +15,25 @@ test("presentation values agree with the canonical rules", () => {
   };
   assert.equal(capture(/\*\*Release:\*\* (\S+)/), archiveFormat.release);
   assert.equal(Number(capture(/deck of (\d+) cards/)), archiveFormat.deckSize);
-  assert.equal(Number(capture(/top (\d+) cards your \*\*Library\*\*/)), archiveFormat.librarySize);
+  assert.equal(Number(capture(/top (\d+) cards as your \*\*Library\*\*/)), archiveFormat.librarySize);
   assert.equal(Number(capture(/begins the game with \*\*(\d+) life\*\*/)), archiveFormat.startingLife);
   assert.equal(Number(capture(/usually (\d+) cards/)), archiveFormat.standardArchiveSize);
   assert.match(rules, /put the top card of your Archive into your hand, then choose a card from your hand and put it on the bottom of your Archive/);
-  assert.match(rules, /On each mulligan, combine your hand, Library and Archive/);
   assert.equal(archiveFormat.librarySize + archiveFormat.standardArchiveSize, archiveFormat.standardDeckSize);
+  assert.equal(Number(capture(/your Archive starts with (\d+) cards\./)), archiveFormat.solRingArchiveSize);
+  assert.equal(archiveFormat.solRingDeckSize, archiveFormat.standardDeckSize - 1);
+  assert.equal(archiveFormat.librarySize + archiveFormat.solRingArchiveSize, archiveFormat.solRingDeckSize);
+});
+
+test("setup places optional Sol Ring before shuffling and keeps the full seven", () => {
+  const setup = read("../RULES.md").split("## 2. Setup")[1].split("## 3.")[0];
+  const steps = setup.trim().split(/^\d+\. /m).slice(1);
+  assert.equal(steps.length, 4);
+  assert.match(steps[0], /If your deck includes Sol Ring, you may put it onto the battlefield/);
+  assert.match(steps[1], /Shuffle all remaining cards/);
+  assert.match(steps[2], /Library.*face down as your \*\*Archive/);
+  assert.match(steps[3], /Draw seven cards from your Library.*No mulligans/);
+  assert.equal(archiveFormat.mulligans, 0);
 });
 
 test("generated share-card HTML is current", () => {
@@ -30,9 +43,9 @@ test("generated share-card HTML is current", () => {
 
 test("share-card rendering uses supplied format values and escapes release labels", () => {
   const html = renderShareCard(read("../scripts/share-card.template.html"), {
-    ...archiveFormat, librarySize: 51, standardArchiveSize: 48, startingLife: 31, release: "Test <release>",
+    ...archiveFormat, librarySize: 51, mulligans: 1, startingLife: 31, release: "Test <release>",
   });
-  for (const number of [51, 48, 31]) assert.ok(html.includes(`<strong>${number}</strong>`));
+  for (const number of [51, 1, 31]) assert.ok(html.includes(`<strong>${number}</strong>`));
   assert.ok(html.includes("ARCHIVE TEST &lt;RELEASE&gt;"));
   assert.throws(() => renderShareCard("{{unknown}}"), /Unknown share-card field/);
 });

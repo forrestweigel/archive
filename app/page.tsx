@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight, Circle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { DeckSplit } from "@/components/deck-split";
+import { SetupSteps } from "@/components/setup-steps";
 import { MechanicDiagram } from "@/components/mechanic-diagram";
 import forest from "@/app/artwork/forest.jpg";
 import spirit from "@/app/artwork/spirit.jpg";
@@ -60,24 +61,16 @@ export default function Home() {
       </section>
       <section id="how-to-play" className="section-paper section-pad">
         <div className="shell">
-          <div className="section-heading">
-            <div>
-              <h2>SET UP YOUR GAME</h2>
-            </div>
-            <p>
-              Put your commanders in the command zone. If your deck includes Sol Ring,
-              you may set it aside. Shuffle the rest. The diagram shows the standard split without setting a card aside.
+          <div className="mb-9 flex flex-wrap items-center justify-between gap-4 border-b border-border pb-6">
+            <h2>SET UP YOUR GAME</h2>
+            <p className="eyebrow flex items-center gap-3">
+              <strong className="font-heading text-4xl font-black tracking-tight text-primary sm:text-5xl">{archiveFormat.startingLife}</strong>
+              Starting life
             </p>
           </div>
-          <DeckSplit />
-          <div className="setup-caption">
-            <p>
-              Without looking at or choosing cards, take the top {archiveFormat.librarySize} as your
-              Library. Place all remaining cards face down as your Archive.
-            </p>
-            <p>If you set Sol Ring aside, start with it in hand and draw six. Otherwise, draw seven.
-              On each mulligan, recombine the piles and your hand, choose again and repeat the split.
-              Start at {archiveFormat.startingLife} life.</p>
+          <div className="grid items-center gap-10 lg:grid-cols-[5fr_6fr] lg:gap-16">
+            <SetupSteps />
+            <DeckSplit />
           </div>
         </div>
       </section>
@@ -149,7 +142,7 @@ export default function Home() {
                 artwork: animalBand,
                 position: "center 60%",
                 title: "Frequently asked questions",
-                text: "Sol Ring, mulligans, Exchange and an empty Library.",
+                text: "Sol Ring, opening hands, Exchange and an empty Library.",
                 href: "/faq",
                 cta: "Read the FAQ",
               },

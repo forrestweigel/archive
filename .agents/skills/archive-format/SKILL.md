@@ -18,9 +18,10 @@ For exact gameplay rules, always read the repository-root `RULES.md`. `RULES.md`
 A normal Commander deck is transformed at game setup:
 
 - The commander or commanders go in the command zone as normal.
-- Optionally set aside Sol Ring if present, then shuffle the rest.
+- If your deck includes Sol Ring, you may put it onto the battlefield before shuffling the rest.
 - 50 become the player's Library.
-- 49 cards become the player's face-down Archive in the standard split.
+- The rest form the face-down Archive.
+- Everyone draws seven cards. No mulligans.
 - Players start at 30 life.
 
 The random 50-card Library means the same Commander deck can produce substantially different games.
@@ -46,7 +47,7 @@ The format should remain easy to explain and physically easy to play.
 
 ## Signature mechanics
 
-Keep 30 life. Before shuffling, a player whose deck includes Sol Ring may set it aside. Split 50 into the Library and the rest into the Archive (48 with one commander and Sol Ring set aside). Take Sol Ring plus six from the Library if selected, otherwise draw seven. On every mulligan recombine hand, Library and Archive, choose again, shuffle and repeat the split. The first multiplayer mulligan is free. Sol Ring may go on the bottom of the Library when reducing a kept hand.
+Keep the four setup steps together in play order. Put commanders in the command zone and optionally put Sol Ring from the deck onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven even when Sol Ring is in play. There are no mulligans, including the free multiplayer mulligan. Players start at 30 life.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 
@@ -168,7 +169,7 @@ A first-time visitor should understand Archive in this order:
 2. **Use the Commander deck you already have.**
 3. **Understand why Archive exists: its six design goals.**
 4. **Explain optional Sol Ring before the standard split.**
-5. **Start at 30 life and explain opening hands and mulligans.**
+5. **Start at 30 life and draw seven with no mulligans.**
 6. **Learn Exchange.**
 7. **Everything else follows normal Commander rules.**
 
@@ -176,7 +177,7 @@ The visual centerpiece should be the setup transformation:
 
 `99 → 50 LIBRARY + 49 ARCHIVE`
 
-Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Label the diagram as standard and explain how setting aside Sol Ring affects the split.
+Show both one-commander examples in the shared deck diagram. The standard split is 99 → 50 + 49. With Sol Ring on the battlefield, it is 98 → 50 + 48. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
 
 Do not bury this below extensive explanation.
 
@@ -226,16 +227,16 @@ Front:
 
 - Supplied Archive logo, with **SHUFFLE. SPLIT. PLAY.** readable when space allows
 - Alpha designation
-- Setup in plain text
-- Strong visual: `99 → 50 Library + 49 Archive`
+- Four setup steps from `RULES.md`, including the optional Sol Ring start and no mulligans
+- Shared deck diagram with both one-commander examples
 - Starting Life: 30
-- Brief Archive definition
 - `All other Commander rules apply.`
 
 Back:
 
-- Opening hands and mulligans
+- Archive definition
 - Exchange
+- Empty Library
 
 Use large readable typography and simple visual sequences. Avoid excessive numbered steps, repeated reminders, or explanations of ordinary Commander rules.
 

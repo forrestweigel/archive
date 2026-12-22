@@ -3,7 +3,8 @@
 ## Alpha Revision 4
 
 - Exchange is now the only Archive action. Take the top card into hand before deciding what to put back. Removed Discovery and Research.
-- Added an optional Sol Ring opening hand. On each mulligan, choose again and repeat the split.
+- Before shuffling, players whose decks include Sol Ring may put it onto the battlefield.
+- Everyone draws seven cards and keeps that hand. There are no mulligans.
 
 ## Alpha Revision 3
 

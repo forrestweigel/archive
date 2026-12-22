@@ -48,7 +48,7 @@ test("sends the complete report only to the configured recipient, with stable re
   assert.match(email.text, /Game duration \(minutes\): 60/);
   assert.match(email.text, /Exchanges: Often/);
   assert.match(email.text, /Exchange decisions: Once/);
-  assert.match(email.text, /Sol Ring starts: Two/);
+  assert.match(email.text, /Players starting with Sol Ring in play: Two/);
   assert.match(email.text, /Game ending: Combat/);
   assert.match(email.text, /Good game/);
   assert.equal(calls[0].headers["Idempotency-Key"], calls[1].headers["Idempotency-Key"]);

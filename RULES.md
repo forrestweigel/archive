@@ -4,29 +4,28 @@
 
 Archive is a variant of Commander designed to be played with an existing legal Commander deck. Unless these rules say otherwise, normal Commander rules apply.
 
-## 1. Deck
+## 1. Deck and starting life
 
-Each player brings a normal legal Commander deck of 100 cards, including their commander or commanders.
+Each player brings a legal Commander deck of 100 cards, including their commander or commanders. No rebuilding is required.
 
-Archive does not require players to rebuild or modify their Commander decks.
+Each player begins the game with **30 life**.
 
 ## 2. Setup
 
-1. Remove your commander or commanders from the deck and place them in the command zone as normal.
-2. If your deck includes Sol Ring, you may set it aside before shuffling.
-3. Shuffle the remaining cards. Without looking at or choosing cards, make the top 50 cards your **Library**.
-4. Place all remaining cards face down as your **Archive**.
-5. Each player begins the game with **30 life**.
+1. **Commanders and Sol Ring**
+   Put your commander or commanders in the command zone. If your deck includes Sol Ring, you may put it onto the battlefield.
+2. **Shuffle**
+   Shuffle all remaining cards together.
+3. **Split**
+   Take the top 50 cards as your **Library** without looking at them. Place the rest face down as your **Archive**.
+4. **Draw**
+   Draw seven cards from your Library, even if Sol Ring is in play. **No mulligans.**
 
-Your starting Library is always 50 cards. Your Archive is the rest of the shuffled deck, usually 49 cards. With one commander and Sol Ring set aside, your Archive starts with 48 cards.
+## 3. The Archive
 
-## 3. Opening hands and mulligans
+Your Library always starts with 50 cards. The rest of the shuffled deck forms your Archive, usually 49 cards. With one commander and Sol Ring on the battlefield, your Archive starts with 48 cards.
 
-If you set Sol Ring aside, put it into your opening hand and draw six cards from your Library. Otherwise, draw seven. Players without Sol Ring in their deck do not receive one.
-
-On each mulligan, combine your hand, Library and Archive. Choose again whether to set aside Sol Ring if your deck includes it, then shuffle, repeat the split and take a new opening hand.
-
-Follow normal multiplayer mulligan rules. The first mulligan is free. For each additional mulligan, put one card from your kept hand on the bottom of your Library. You may choose Sol Ring.
+Keep your Archive face down and separate from your Library. Ordinary Magic effects do not treat the Archive as any normal game zone. Only Archive rules can access or move its cards.
 
 ## 4. Exchange
 
@@ -34,19 +33,11 @@ Follow normal multiplayer mulligan rules. The first mulligan is free. For each a
 
 You may choose the card you just received. Exchange does not count as drawing, discarding or exiling a card.
 
-## 5. The Archive
+## 5. Library and Losing the Game
 
-The Archive is kept face down.
+Your Archive does not refill an empty Library. Normal Magic rules for drawing from an empty Library apply.
 
-Ordinary Magic effects do not treat the Archive as the Library, hand, graveyard, exile, command zone, or any other normal game zone. The Archive can only be interacted with as specifically provided by Archive rules.
-
-## 6. Library and Losing the Game
-
-The Archive is not a backup Library.
-
-Normal Magic rules for drawing from an empty Library continue to apply. Cards do not automatically move from the Archive to the Library when the Library becomes empty.
-
-## 7. Commander Rules
+## 6. Commander Rules
 
 Except for the changes stated in this document, normal Commander rules apply.
 

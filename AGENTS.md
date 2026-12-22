@@ -83,7 +83,7 @@ The defining setup visual is:
 
 `99 cards → 50-card Library + 49-card Archive`
 
-Use 50/49 in standard setup copy and visuals. The rules and FAQ clarify that the Library starts with 50 cards and all remaining deck cards become the Archive, which may not contain exactly 49 cards. Label the diagram as standard and explain how setting aside Sol Ring affects the split.
+Show both one-commander examples in the shared deck diagram. The standard split is 99 → 50 + 49. With Sol Ring on the battlefield, it is 98 → 50 + 48. The Library always starts with 50 cards and the remaining shuffled cards form the Archive.
 
 ## Planned site areas
 
@@ -120,7 +120,7 @@ Capitalize defined format terms consistently:
 - Exchange
 - Sol Ring
 
-Keep 30 life. Before shuffling, a player whose deck includes Sol Ring may set it aside. Split 50 into the Library and the rest into the Archive (48 with one commander and Sol Ring set aside). Take Sol Ring plus six from the Library if selected, otherwise draw seven. On every mulligan recombine hand, Library and Archive, choose again, shuffle and repeat the split. The first multiplayer mulligan is free. Sol Ring may go on the bottom of the Library when reducing a kept hand.
+Keep the four setup steps together in play order. Put commanders in the command zone and optionally put Sol Ring from the deck onto the battlefield. Shuffle the remaining cards. Split the top 50 into the Library and put the rest face down in the Archive. Draw seven even when Sol Ring is in play. There are no mulligans, including the free multiplayer mulligan. Players start at 30 life.
 
 Exchange is the only Archive action. Once during each of your turns, as a sorcery, you may put the top Archive card into your hand, then choose any card in hand (including that card) for the bottom of your Archive. This is neither a draw nor a discard. Seeing the card first makes the decision easier. Library searches follow normal Magic rules.
 

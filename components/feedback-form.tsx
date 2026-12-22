@@ -97,13 +97,13 @@ export function FeedbackForm() {
         </div>
         <div>
           <label htmlFor="solRing" className="form-label">
-            How many players started with Sol Ring?
+            How many players started with Sol Ring on the battlefield?
           </label>
           <Input
             id="solRing"
             name="solRing"
             maxLength={500}
-            placeholder="A rough estimate is fine"
+            placeholder="Enter 0 if nobody did"
           />
         </div>
         <div>

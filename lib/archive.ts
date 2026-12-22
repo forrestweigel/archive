@@ -28,24 +28,28 @@ export const faqs = [
     `No. Bring an existing legal Commander deck of ${archiveFormat.deckSize} cards, including your commander or commanders. Archive does not require you to rebuild or modify it.`,
   ],
   [
+    "Can I start with Sol Ring on the battlefield?",
+    "Yes, if Sol Ring is in your deck. Put it onto the battlefield before you shuffle, or leave it in your deck and shuffle it in. If your deck doesn’t include Sol Ring, you don’t get one.",
+  ],
+  [
     "Can I choose which cards go into my Library?",
-    `No. Put your commander or commanders in the command zone, optionally set aside Sol Ring if present, shuffle the remaining cards, then take the top ${archiveFormat.librarySize} as your Library without looking at or choosing cards. All remaining cards become your face-down Archive.`,
+    `No. After shuffling, take the top ${archiveFormat.librarySize} cards without looking. The rest go face down in your Archive.`,
   ],
   [
     `Does the Archive always start with ${archiveFormat.standardArchiveSize} cards?`,
-    `Not necessarily. Take the top ${archiveFormat.librarySize} cards of your shuffled deck for your Library, then put the rest into your Archive. That will usually be ${archiveFormat.standardArchiveSize} cards.`,
+    `No. Your Library always gets the top ${archiveFormat.librarySize} cards. With one commander, that leaves ${archiveFormat.standardArchiveSize} cards in your Archive, or ${archiveFormat.solRingArchiveSize} if you put Sol Ring onto the battlefield before shuffling.`,
+  ],
+  [
+    "Does Sol Ring count toward my opening hand?",
+    "No. If you start with Sol Ring on the battlefield, you still draw seven cards from your Library.",
+  ],
+  [
+    "Can I take a mulligan?",
+    "No. Everyone keeps their opening seven. There’s no free multiplayer mulligan in Archive.",
   ],
   [
     "Can I search or look through my Archive?",
     "You cannot search or browse your Archive. Ordinary Magic effects cannot access its cards. A search that finds nothing has no special effect.",
-  ],
-  [
-    "Can I start with Sol Ring?",
-    "Only if it’s in your deck. You may set it aside before shuffling and splitting. Take it into hand and draw six from your Library. Otherwise, draw seven.",
-  ],
-  [
-    "Can I change my mind on a mulligan?",
-    "Yes. Each time, combine your hand, Library and Archive, choose again about Sol Ring, shuffle and repeat the split. Your first multiplayer mulligan is free. For each additional one, put a card from your kept hand on the bottom of your Library. Sol Ring is eligible.",
   ],
   [
     "How does Exchange work?",
